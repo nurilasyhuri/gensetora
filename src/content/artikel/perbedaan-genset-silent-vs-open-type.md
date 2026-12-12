@@ -5,7 +5,7 @@ description: 'Ketahui perbandingan teknis genset silent canopy kedap suara vs ge
 publishDate: '5 November 2026'
 author: 'Tim Rekayasa Gensetora'
 category: 'Komparasi Unit'
-tags: ['genset silent vs open', 'genset kedap suara', 'genset open type', 'canopy soundproof', 'tingkat desibel genset']
+tags: ['genset silent vs open', 'genset kedap suara', 'genset open type', 'canopy soundproof', 'tingkat desibel genset', 'jasa pembuatan panel ats amf', 'jasa pembuatan ruang genset soundproof', 'harga panel sinkron genset', 'kontraktor instalasi genset']
 heroImage: '/images/machine-silent.webp'
 featured: false
 ---
@@ -74,3 +74,22 @@ Sangat aman. Box canopy genset silent didesain weatherproof tahan air hujan deng
 Bisa, dengan membuat soundproofing akustik pada dinding ruangan atau memasang custom canopy over-chassis di workshop kami.
 
 ---
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pembuatan Panel ATS-AMF, Ruang Soundproof & Instalasi Genset
+
+Butuh **jasa pembuatan panel ATS-AMF**, **panel sinkron genset**, atau **jasa pembuatan ruang genset soundproof & tangki solar**? **GENSETORA** mengerjakan instalasi mekanikal-elektrikal genset terima beres sesuai standar keselamatan industri.
+
+- **Jasa Perakitan Panel ATS-AMF & Sinkronisasi**: Menggunakan modul kontrol andal (DeepSea/SmartGen) dan komponen breaker bersertifikat.
+- **Jasa Fabrikasi Ruang Soundproof, Ducting & Knalpot**: Meredam kebisingan ruang genset gedung dan memastikan sirkulasi udara panas optimal.
+- **Jasa Instalasi Genset & Uji Commissioning**: Termasuk pengadaan tangki solar harian/bulanan serta pengujian beban penuh.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa pembuatan panel ATS-AMF dan instalasi ruang genset?**
+Harga tergantung kapasitas ampere/kVA genset, merek komponen breaker, serta luasan peredam ruang genset. Tim engineering kami siap membuatkan desain dan RAB rinci.
+
+**Apakah pengerjaan panel dan instalasi genset disertai garansi?**
+Ya, setiap perakitan panel ATS-AMF dan instalasi ruang genset dilengkapi garansi pengerjaan, wiring diagram, dan pendampingan uji fungsi.

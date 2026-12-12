@@ -5,7 +5,7 @@ description: 'Panduan checklist perawatan preventif genset diesel berstandar ISO
 publishDate: '5 November 2026'
 author: 'Tim Rekayasa Gensetora'
 category: 'Perawatan & Servis'
-tags: ['maintenance genset diesel', 'jadwal servis 250 jam', 'ganti oli genset', 'filter solar genset', 'perawatan preventif genset']
+tags: ['maintenance genset diesel', 'jadwal servis 250 jam', 'ganti oli genset', 'filter solar genset', 'perawatan preventif genset', 'jasa sewa genset silent', 'harga rental genset per hari', 'sewa genset event & pabrik', 'vendor rental genset 24 jam']
 heroImage: '/images/machine-diesel.webp'
 featured: false
 ---
@@ -73,3 +73,22 @@ Gunakan oli mesin diesel tugas berat SAE 15W-40 dengan standar API Service CI-4 
 Pemanasan tanpa beban melebihi 20 menit menyebabkan pembakaran solar tidak sempurna yang memicu kerak karbon di lubang knalpot (wet stacking).
 
 ---
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Sewa Genset Silent & Harga Rental Harian/Bulanan
+
+Membutuhkan **jasa sewa genset silent** untuk event, konser, konstruksi, atau backup listrik pabrik? **GENSETORA** menyediakan **layanan rental genset** kapasitas 20 kVA hingga 2000 kVA lengkap dengan kabel power, tangki solar, dan operator standby 24 jam.
+
+- **Rental Genset Silent Harian, Mingguan & Bulanan**: Unit bersih, suara senyap, dan performa tegangan stabil.
+- **Paket Sewa Genset Terima Beres**: Sudah termasuk pengiriman armada, instalasi kabel, dan teknisi jaga di lokasi.
+- **Harga Sewa Genset Kompetitif**: Tersedia diskon khusus untuk kontrak sewa proyek jangka panjang maupun kebutuhan darurat.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga sewa genset silent per hari atau per bulan?**
+Harga rental genset ditentukan oleh kapasitas kVA, durasi pemakaian (8 jam/12 jam/24 jam), kebutuhan bahan bakar solar, serta jarak pengiriman. Hubungi GENSETORA untuk pricelist terbaru.
+
+**Apakah layanan sewa genset sudah termasuk kabel power dan operator?**
+Ya, paket sewa standar sudah termasuk kabel power sepanjang kebutuhan dasar, instalasi ke panel, dan operator mekanik berpengalaman.

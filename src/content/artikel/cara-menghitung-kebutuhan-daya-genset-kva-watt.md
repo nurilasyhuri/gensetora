@@ -5,7 +5,7 @@ description: 'Panduan teknis menghitung kapasitas genset yang tepat. Rumus konve
 publishDate: '5 November 2026'
 author: 'Tim Rekayasa Gensetora'
 category: 'Panduan Teknis'
-tags: ['hitung daya genset', 'rumus kva ke kw', 'power factor genset', 'starting surge motor', 'kapasitas genset']
+tags: ['hitung daya genset', 'rumus kva ke kw', 'power factor genset', 'starting surge motor', 'kapasitas genset', 'jasa pembuatan panel ats amf', 'jasa pembuatan ruang genset soundproof', 'harga panel sinkron genset', 'kontraktor instalasi genset']
 heroImage: '/images/machine-ats.webp'
 featured: false
 ---
@@ -73,3 +73,22 @@ Karena faktor daya genset adalah 0.8, kapasitas aktif maksimal genset 50 kVA ada
 
 ### Berapa persen beban minimum yang disarankan agar genset tidak rusak?
 Genset diesel tidak boleh dijalankan dengan beban di bawah 30% dalam waktu lama untuk menghindari fenomena wet stacking (solar tidak terbakar sempurna di knalpot).
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pembuatan Panel ATS-AMF, Ruang Soundproof & Instalasi Genset
+
+Butuh **jasa pembuatan panel ATS-AMF**, **panel sinkron genset**, atau **jasa pembuatan ruang genset soundproof & tangki solar**? **GENSETORA** mengerjakan instalasi mekanikal-elektrikal genset terima beres sesuai standar keselamatan industri.
+
+- **Jasa Perakitan Panel ATS-AMF & Sinkronisasi**: Menggunakan modul kontrol andal (DeepSea/SmartGen) dan komponen breaker bersertifikat.
+- **Jasa Fabrikasi Ruang Soundproof, Ducting & Knalpot**: Meredam kebisingan ruang genset gedung dan memastikan sirkulasi udara panas optimal.
+- **Jasa Instalasi Genset & Uji Commissioning**: Termasuk pengadaan tangki solar harian/bulanan serta pengujian beban penuh.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa pembuatan panel ATS-AMF dan instalasi ruang genset?**
+Harga tergantung kapasitas ampere/kVA genset, merek komponen breaker, serta luasan peredam ruang genset. Tim engineering kami siap membuatkan desain dan RAB rinci.
+
+**Apakah pengerjaan panel dan instalasi genset disertai garansi?**
+Ya, setiap perakitan panel ATS-AMF dan instalasi ruang genset dilengkapi garansi pengerjaan, wiring diagram, dan pendampingan uji fungsi.

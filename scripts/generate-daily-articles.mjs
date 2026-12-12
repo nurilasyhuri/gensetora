@@ -2,6 +2,144 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "sewa|rental|event|konser",
+    "tags": [
+      "jasa sewa genset silent",
+      "harga rental genset per hari",
+      "sewa genset event & pabrik",
+      "vendor rental genset 24 jam"
+    ],
+    "h2": "Jasa Sewa Genset Silent & Harga Rental Harian/Bulanan",
+    "intro": "Membutuhkan **jasa sewa genset silent** untuk event, konser, konstruksi, atau backup listrik pabrik? **GENSETORA** menyediakan **layanan rental genset** kapasitas 20 kVA hingga 2000 kVA lengkap dengan kabel power, tangki solar, dan operator standby 24 jam.",
+    "bullets": [
+      "**Rental Genset Silent Harian, Mingguan & Bulanan**: Unit bersih, suara senyap, dan performa tegangan stabil.",
+      "**Paket Sewa Genset Terima Beres**: Sudah termasuk pengiriman armada, instalasi kabel, dan teknisi jaga di lokasi.",
+      "**Harga Sewa Genset Kompetitif**: Tersedia diskon khusus untuk kontrak sewa proyek jangka panjang maupun kebutuhan darurat."
+    ],
+    "faqQ1": "Berapa harga sewa genset silent per hari atau per bulan?",
+    "faqA1": "Harga rental genset ditentukan oleh kapasitas kVA, durasi pemakaian (8 jam/12 jam/24 jam), kebutuhan bahan bakar solar, serta jarak pengiriman. Hubungi GENSETORA untuk pricelist terbaru.",
+    "faqQ2": "Apakah layanan sewa genset sudah termasuk kabel power dan operator?",
+    "faqA2": "Ya, paket sewa standar sudah termasuk kabel power sepanjang kebutuhan dasar, instalasi ke panel, dan operator mekanik berpengalaman."
+  },
+  {
+    "pattern": "service|servis|overhaul|maintenance|perawatan|repair",
+    "tags": [
+      "jasa service genset industri",
+      "jasa overhaul genset panggilan",
+      "kontrak maintenance genset",
+      "harga service genset berkala"
+    ],
+    "h2": "Jasa Service Genset, Overhaul & Kontrak Maintenance Berkala",
+    "intro": "Mencari **jasa service genset panggilan**, **jasa overhaul mesin genset**, atau **kontrak maintenance genset gedung dan pabrik**? **GENSETORA** didukung mekanik berpengalaman untuk semua merek (Perkins, Cummins, Yanmar, Mitsubishi, Caterpillar, Volvo) dengan spare part asli.",
+    "bullets": [
+      "**Jasa Service Rutin & Top/General Overhaul**: Ganti oli, filter, kalibrasi injektor, hingga perbaikan alternator & AVR.",
+      "**Kontrak Preventive Maintenance Genset B2B**: Menjamin unit selalu siap menyala otomatis saat listrik PLN padam.",
+      "**Respon Teknisi Cepat & Garansi Pekerjaan**: Dilengkapi load bank test dan laporan kondisi kesehatan mesin lengkap."
+    ],
+    "faqQ1": "Berapa biaya jasa service dan overhaul genset di GENSETORA?",
+    "faqA1": "Biaya service bergantung pada kapasitas kVA, merek mesin, serta jenis perawatan (service berkala, troubleshooting, atau general overhaul). Kami memberikan estimasi transparan setelah inspeksi unit.",
+    "faqQ2": "Apakah melayani jasa service genset panggilan ke lokasi pabrik dan gedung?",
+    "faqA2": "Ya, tim mekanik lapangan kami siap datang langsung ke lokasi untuk perbaikan darurat maupun kontrak perawatan terjadwal."
+  },
+  {
+    "pattern": "panel|ats|amf|sinkron|sync|silent|canopy|soundproof|tangki",
+    "tags": [
+      "jasa pembuatan panel ats amf",
+      "jasa pembuatan ruang genset soundproof",
+      "harga panel sinkron genset",
+      "kontraktor instalasi genset"
+    ],
+    "h2": "Jasa Pembuatan Panel ATS-AMF, Ruang Soundproof & Instalasi Genset",
+    "intro": "Butuh **jasa pembuatan panel ATS-AMF**, **panel sinkron genset**, atau **jasa pembuatan ruang genset soundproof & tangki solar**? **GENSETORA** mengerjakan instalasi mekanikal-elektrikal genset terima beres sesuai standar keselamatan industri.",
+    "bullets": [
+      "**Jasa Perakitan Panel ATS-AMF & Sinkronisasi**: Menggunakan modul kontrol andal (DeepSea/SmartGen) dan komponen breaker bersertifikat.",
+      "**Jasa Fabrikasi Ruang Soundproof, Ducting & Knalpot**: Meredam kebisingan ruang genset gedung dan memastikan sirkulasi udara panas optimal.",
+      "**Jasa Instalasi Genset & Uji Commissioning**: Termasuk pengadaan tangki solar harian/bulanan serta pengujian beban penuh."
+    ],
+    "faqQ1": "Berapa harga jasa pembuatan panel ATS-AMF dan instalasi ruang genset?",
+    "faqA1": "Harga tergantung kapasitas ampere/kVA genset, merek komponen breaker, serta luasan peredam ruang genset. Tim engineering kami siap membuatkan desain dan RAB rinci.",
+    "faqQ2": "Apakah pengerjaan panel dan instalasi genset disertai garansi?",
+    "faqA2": "Ya, setiap perakitan panel ATS-AMF dan instalasi ruang genset dilengkapi garansi pengerjaan, wiring diagram, dan pendampingan uji fungsi."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jual genset silent bergaransi",
+      "harga genset baru per kva",
+      "distributor genset resmi",
+      "jasa pengadaan genset industri"
+    ],
+    "h2": "Jual Genset Baru, Pengadaan Industri & Harga Resmi Bergaransi",
+    "intro": "Sedang mencari **distributor jual genset resmi**, **harga genset silent terbaru**, atau **vendor pengadaan genset industri**? **GENSETORA** menyediakan unit genset tipe Silent, Open, dan Trailer kapasitas 10 – 2500 kVA bergaransi resmi lengkap dengan layanan instalasi nasional.",
+    "bullets": [
+      "**Jual Genset Silent & Open Bergaransi Resmi**: Pilihan mesin Perkins, Cummins, Yanmar, Isuzu, Mitsubishi, hingga Lovol.",
+      "**Paket Pengadaan + Instalasi + Panel ATS-AMF**: Solusi satu pintu untuk pabrik, rumah sakit, hotel, perkantoran, dan proyek tambang.",
+      "**Harga Genset Kompetitif & Layanan Purnajual**: Ketersediaan spare part terjamin serta dukungan teknisi servis ke seluruh Indonesia."
+    ],
+    "faqQ1": "Berapa harga jual genset silent baru untuk kebutuhan kantor atau pabrik?",
+    "faqA1": "Harga genset sangat bergantung pada kapasitas kVA, merek engine & alternator, serta tipe silent atau open. Konsultasikan beban daya listrik (Watt/kVA) Anda agar tim GENSETORA dapat merekomendasikan kapasitas paling efisien.",
+    "faqQ2": "Apakah pembelian genset di GENSETORA sudah termasuk uji coba dan garansi?",
+    "faqA2": "Ya, setiap unit baru melalui pengujian load test sebelum kirim dan dilindungi garansi resmi serta layanan commissioning di lokasi proyek."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -543,7 +681,7 @@ function main() {
       continue;
     }
     const content = renderArticle(art, todayStr);
-    fs.writeFileSync(filePath, content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(content, art.slug), 'utf8');
     console.log(`[Baru] Sukses membuat: ${art.slug}.md -> "${art.title}"`);
     createdCount++;
   }
