@@ -1,5 +1,5 @@
 ---
-title: 'Cara Menghitung Kebutuhan Daya Genset (kVA vs kW): Rumus Beban, Power Factor & Lonjakan Starting'
+title: 'Jual, Sewa & Harga: Kebutuhan Daya Genset (kVA vs kW): Rumus Beban, Power Factor & Lonjakan Starting'
 seoTitle: 'Cara Menghitung Kebutuhan Daya Genset kVA vs kW - Panduan'
 description: 'Panduan teknis menghitung kapasitas genset yang tepat. Rumus konversi kVA ke kW, power factor 0.8, lonjakan arus starting motor, dan safe load factor 80%.'
 publishDate: '5 November 2026'

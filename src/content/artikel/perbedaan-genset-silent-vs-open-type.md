@@ -1,5 +1,5 @@
 ---
-title: 'Perbedaan Genset Silent vs Open Type: Mana yang Tepat untuk Kebutuhan Fasilitas Anda?'
+title: 'Jual, Sewa & Harga Genset Silent vs Open Type: Mana yang Tepat untuk Kebutuhan Fasilitas Anda?'
 seoTitle: 'Genset Silent vs Open Type - Perbandingan Lengkap'
 description: 'Ketahui perbandingan teknis genset silent canopy kedap suara vs genset open type rangka terbuka. Analisis tingkat kebisingan, sirkulasi panas, dan peruntukan lokasi.'
 publishDate: '5 November 2026'

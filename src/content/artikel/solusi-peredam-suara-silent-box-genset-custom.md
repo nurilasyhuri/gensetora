@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Pembuatan Silent Box Genset Custom: Solusi Efektif Reduksi Bising Mesin untuk Lingkungan Kerja dan Perumahan'
+title: 'Jual, Sewa & Harga Pembuatan Silent Box Genset Custom: Solusi Efektif Reduksi Bising Mesin untuk Lingkungan Kerja dan Perumahan'
 seoTitle: 'Panduan Silent Box Genset Custom Peredam Suara - Gensetora'
 description: 'Solusi kebisingan genset: panduan fabrikasi silent box custom peredam suara, attenuator, dan kanopi kedap suara untuk kantor, pabrik, dan perumahan.'
 publishDate: '19 November 2026'

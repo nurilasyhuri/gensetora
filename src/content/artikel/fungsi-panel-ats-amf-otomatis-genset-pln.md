@@ -1,5 +1,5 @@
 ---
-title: 'Fungsi Panel ATS-AMF Otomatis: Solusi Perpindahan Listrik PLN ke Genset dalam 5 Detik'
+title: 'Jasa Pembuatan & Pasang Panel ATS-AMF Otomatis: Solusi Perpindahan Listrik PLN ke Genset dalam 5 Detik'
 seoTitle: 'Fungsi Panel ATS-AMF Otomatis Genset PLN - Panduan Lengkap'
 description: 'Pelajari cara kerja panel ATS-AMF otomatis: modul Deep Sea DSE, kontaktor interlock mekanik, genset auto-start saat PLN padam, dan auto-cooling-down.'
 publishDate: '5 November 2026'
