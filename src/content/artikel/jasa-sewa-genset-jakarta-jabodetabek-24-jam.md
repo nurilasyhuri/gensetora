@@ -10,7 +10,11 @@ heroImage: '/images/machine-trailer.webp'
 featured: false
 ---
 
-# Jasa Sewa Genset Jakarta & Jabodetabek: Rental Siap Kirim 24 Jam Lengkap Teknisi Lapangan
+## Jawaban Singkat
+
+Gensetora menyediakan layanan sewa genset silent 24 jam di Jakarta, Tangerang, Bekasi, Depok, dan Bogor mulai kapasitas 20 kVA hingga 2.000 kVA lengkap dengan kabel power, operator standby, dan dukungan mobilisasi cepat untuk event, gedung perkantoran, rumah sakit, hingga backup darurat pabrik.
+
+---
 
 Sebagai pusat bisnis nasional, pemadaman listrik di wilayah Jakarta dan Jabodetabek berpotensi menghentikan operasional kantor Sudirman-Thamrin, merusak inventaris rantai dingin pergudangan Marunda, atau mengacaukan event pameran di ICE BSD. **GENSETORA** mengoperasikan armada rental genset silent siap mobilisasi 24 jam dengan respon darurat cepat.
 

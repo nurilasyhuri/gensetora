@@ -10,7 +10,11 @@ heroImage: '/images/machine-silent.webp'
 featured: true
 ---
 
-# Panduan Pembuatan Silent Box Genset Custom: Solusi Efektif Reduksi Bising Mesin untuk Lingkungan Kerja dan Perumahan
+## Jawaban Singkat
+
+Pembuatan Silent Box genset custom menggunakan pelat baja tebal dengan lapisan rockwool/busa akustik dan *sound attenuator* mampu meredam kebisingan genset open type dari >95 dB menjadi 65–72 dB tanpa mengganggu sirkulasi udara pendingin radiator—solusi paling hemat biaya untuk memenuhi baku mutu kebisingan lingkungan.
+
+---
 
 Suara bising mesin genset sering kali menjadi masalah serius saat listrik padam. Suara deru mesin dan knalpot genset tipe terbuka (*open type*) maupun genset bensin portabel dapat mencapai tingkat kebisingan **85 hingga 105 desibel (dB)**. Tingkat kebisingan setinggi ini tidak hanya memecah konsentrasi kerja di kantor dan mengganggu kenyamanan pengunjung ruko atau kafe, tetapi juga berisiko memicu keluhan warga di area perumahan serta berpotensi melanggar batas baku mutu kebisingan lingkungan kerja (Permenaker No. 5/2018 dan Kepmen LH No. 48/1996).
 

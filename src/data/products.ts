@@ -36,7 +36,7 @@ export interface ProductSpec {
 export const vgenProducts: ProductSpec[] = [
   {
     slug: "vgen-vg-3500-lx",
-    name: "V-GEN VG 3500 LX Portable Gasoline Generator",
+    name: "Jual Genset V-GEN VG 3500 LX Portable 2.200W",
     model: "VG 3500 LX",
     brand: "V-GEN",
     series: "Portable Open Type",
@@ -79,7 +79,7 @@ export const vgenProducts: ProductSpec[] = [
   },
   {
     slug: "vgen-vg-5500-lx",
-    name: "V-GEN VG 5500 LX Portable Gasoline Generator",
+    name: "Harga Genset V-GEN VG 5500 LX Portable 3.000W",
     model: "VG 5500 LX",
     brand: "V-GEN",
     series: "Portable Open Type",
@@ -122,7 +122,7 @@ export const vgenProducts: ProductSpec[] = [
   },
   {
     slug: "vgen-vg-7500-lx",
-    name: "V-GEN VG 7500 LX Portable Gasoline Generator",
+    name: "Jual Genset V-GEN VG 7500 LX Portable 5.500W",
     model: "VG 7500 LX",
     brand: "V-GEN",
     series: "Portable Open Type",
@@ -165,7 +165,7 @@ export const vgenProducts: ProductSpec[] = [
   },
   {
     slug: "vgen-vg-10500-lx",
-    name: "V-GEN VG 10500 LX Portable Gasoline Generator",
+    name: "Supplier Genset V-GEN VG 10500 LX Portable 7.500W",
     model: "VG 10500 LX",
     brand: "V-GEN",
     series: "Portable Open Type",
@@ -208,7 +208,7 @@ export const vgenProducts: ProductSpec[] = [
   },
   {
     slug: "vgen-vg-12500-lx",
-    name: "V-GEN VG 12500 LX Dual Voltage 3-Phase Generator",
+    name: "Jual Genset V-GEN VG 12500 LX 3-Phase 8.500W",
     model: "VG 12500 LX",
     brand: "V-GEN",
     series: "Portable Open Type",
@@ -254,7 +254,7 @@ export const vgenProducts: ProductSpec[] = [
 export const primtechProducts: ProductSpec[] = [
   {
     slug: "primtech-psg-20j",
-    name: "PRIMTECH PSG-20J Diesel Generator",
+    name: "Jual Genset Diesel PRIMTECH PSG-20J 20 kVA",
     model: "PSG-20J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -300,7 +300,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-25j",
-    name: "PRIMTECH PSG-25J Diesel Generator",
+    name: "Harga Genset Diesel PRIMTECH PSG-25J 25 kVA",
     model: "PSG-25J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -346,7 +346,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-38j",
-    name: "PRIMTECH PSG-38J Diesel Generator",
+    name: "Distributor Genset Diesel PRIMTECH PSG-38J 38 kVA",
     model: "PSG-38J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -392,7 +392,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-63j",
-    name: "PRIMTECH PSG-63J Diesel Generator",
+    name: "Jual Genset Diesel PRIMTECH PSG-63J 63 kVA",
     model: "PSG-63J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -438,7 +438,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-125j",
-    name: "PRIMTECH PSG-125J Common Rail Diesel Generator",
+    name: "Supplier Genset Diesel PRIMTECH PSG-125J 125 kVA",
     model: "PSG-125J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -484,7 +484,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-250j",
-    name: "PRIMTECH PSG-250J 6-Cylinder Common Rail Generator",
+    name: "Jual Genset Diesel PRIMTECH PSG-250J 250 kVA",
     model: "PSG-250J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -530,7 +530,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-375j",
-    name: "PRIMTECH PSG-375J Industrial Powerhouse Generator",
+    name: "Distributor Genset PRIMTECH PSG-375J 375 kVA",
     model: "PSG-375J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",
@@ -576,7 +576,7 @@ export const primtechProducts: ProductSpec[] = [
   },
   {
     slug: "primtech-psg-500j",
-    name: "PRIMTECH PSG-500J Mega Power Industrial Generator",
+    name: "Jual Genset Industri PRIMTECH PSG-500J 500 kVA",
     model: "PSG-500J",
     brand: "PRIMTECH",
     series: "Prime Series Diesel",

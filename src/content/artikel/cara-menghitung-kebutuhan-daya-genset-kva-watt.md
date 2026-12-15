@@ -10,7 +10,11 @@ heroImage: '/images/machine-ats.webp'
 featured: false
 ---
 
-# Cara Menghitung Kebutuhan Daya Genset (kVA vs kW): Rumus Beban, Power Factor & Lonjakan Starting
+## Jawaban Singkat
+
+Untuk menentukan kapasitas genset yang aman, konversikan total beban listrik aktif (kW) ke kVA dengan membaginya terhadap faktor daya 0,8 ($\text{kVA} = \text{kW} / 0{,}8$), lalu tambahkan margin cadangan 20%–25% agar genset bekerja pada beban optimal 75%–80% dan mampu menahan lonjakan arus *starting* motor listrik atau AC.
+
+---
 
 Menentukan kapasitas genset untuk rumah sakit, pabrik, ruko, atau event sering menimbulkan kebingungan antara satuan kVA (daya semu) dan kW (daya aktif). Salah memilih kapasitas berakibat fatal: genset mati mendadak (*tripping*) saat beban puncak atau pemborosan biaya investasi unit yang terlalu besar.
 

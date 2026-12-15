@@ -10,7 +10,11 @@ heroImage: '/images/machine-silent.webp'
 featured: false
 ---
 
-# Perbedaan Genset Silent vs Open Type: Mana yang Tepat untuk Kebutuhan Fasilitas Anda?
+## Jawaban Singkat
+
+Genset Silent dilengkapi kanopi baja peredam suara (tingkat kebisingan ≤65–75 dB pada jarak 7 meter) dan tahan cuaca hujan-panas sehingga langsung siap ditempatkan di area terbuka perkantoran, hotel, dan rumah sakit. Genset Open Type lebih hemat biaya unit dan mudah perawatannya, ideal bila fasilitas Anda sudah memiliki ruang genset (*power house*) kedap suara khusus.
+
+---
 
 Dalam memilih genset untuk operasional usaha, dua model desain fisik yang paling sering dijumpai adalah **Genset Silent Type (Canopy Soundproof)** dan **Genset Open Type (Rangka Terbuka Skid Base)**. Keduanya menggunakan mesin diesel dan alternator yang identik, namun memiliki perbedaan signifikan pada konstruksi akustik, sistem pendingin radiator, dan regulasi penempatan.
 

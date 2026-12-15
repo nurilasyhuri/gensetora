@@ -1,4 +1,6 @@
 ---
+import AnalyticsTracker from '../components/AnalyticsTracker.astro';
+
 interface Props {
   title?: string;
   description?: string;
@@ -8,8 +10,8 @@ interface Props {
 }
 
 const {
-  title = "Gensetora: Generator & Power Solutions Indonesia",
-  description = "Pusat solusi genset terpadu kapasitas 1 kVA – 2.000 kVA di Indonesia: Jual unit baru bergaransi, sewa harian-bulanan, service overhaul, dan maintenance berkala resmi.",
+  title = "Jual & Sewa Genset 1-2.000 kVA Distributor Resmi - Gensetora",
+  description = "Distributor jual genset baru bergaransi 1-2.000 kVA, sewa genset harian-bulanan, jasa service overhaul, dan pembuatan silent box genset custom se-Indonesia.",
   image = "/images/hero-bg.webp",
   ogType = "website",
   schemas = []
@@ -32,6 +34,8 @@ const ogImageUrl = new URL(image, siteUrl).href;
     <meta name="description" content={description} />
     <meta name="author" content="PT. Gensetora Daya Nusantara" />
     <meta name="publisher" content="PT. Gensetora Daya Nusantara" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
 
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
@@ -58,6 +62,7 @@ const ogImageUrl = new URL(image, siteUrl).href;
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;600;700;800;900&display=swap"
       rel="stylesheet"
     />
+    <AnalyticsTracker />
 
     <style is:global>
       :root {

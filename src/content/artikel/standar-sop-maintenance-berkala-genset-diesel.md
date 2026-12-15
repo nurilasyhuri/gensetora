@@ -10,7 +10,11 @@ heroImage: '/images/machine-diesel.webp'
 featured: false
 ---
 
-# Standar SOP Maintenance Berkala Genset Diesel: Pemeriksaan 250 Jam, Ganti Oli, & Kuras Filter
+## Jawaban Singkat
+
+SOP perawatan berkala genset diesel meliputi inspeksi harian (level oli, air radiator, tegangan aki), servis rutin setiap 250–500 jam kerja atau 6 bulan sekali (ganti oli mesin, filter oli, filter solar/water separator, filter udara), serta uji beban (*load bank test*) tahunan agar unit selalu siap saat listrik PLN padam.
+
+---
 
 Genset darurat sering kali tidak menyala justru pada saat paling dibutuhkan. Fakta di lapangan menunjukkan bahwa 80% kegagalan genset start saat pemadaman PLN disebabkan oleh kurangnya perawatan berkala: aki starter soak, filter solar tersumbat endapan lilin, atau oli mesin mengental akibat lama tidak diganti.
 

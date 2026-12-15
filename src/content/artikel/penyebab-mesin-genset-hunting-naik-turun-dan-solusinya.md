@@ -10,7 +10,11 @@ heroImage: '/images/machine-opentype.webp'
 featured: false
 ---
 
-# Penyebab Frekuensi Genset Hunting (Putaran Mesin Naik-Turun) dan Solusi Kalibrasi Governor
+## Jawaban Singkat
+
+Gejala genset *hunting* (putaran RPM dan frekuensi Hz naik-turun tidak stabil) paling sering disebabkan oleh filter solar tersumbat, kebocoran udara pada saluran bahan bakar, actuator/governor elektronik yang tidak terkalibrasi, atau injektor kotor. Penanganan cepat mencegah kerusakan AVR dan peralatan elektronik beban.
+
+---
 
 Pernahkah Anda mendengar mesin genset mengeluarkan suara raungan putaran RPM yang berayun naik-turun secara berirama? Kondisi ini di dunia mekanikal dikenal sebagai fenomena **Hunting**. Fenomena hunting menyebabkan frekuensi listrik berfluktuasi liar (misal 45 Hz melonjak ke 55 Hz), yang berisiko membakar komponen sensitif seperti server IT, AC inverter, dan PLC pabrik.
 

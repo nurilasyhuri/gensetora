@@ -10,7 +10,11 @@ heroImage: '/images/machine-trailer.webp'
 featured: false
 ---
 
-# Panduan Lengkap Sewa Genset Harian & Bulanan: Biaya Rental, Operator, BBM Solar, & Kabel Power
+## Jawaban Singkat
+
+Skema sewa genset terbagi menjadi sewa harian/event (umumnya paket 8–12 jam kerja lengkap operator & kabel power) dan sewa bulanan proyek/pabrik (minimal 200 jam/bulan dengan tarif per jam jauh lebih ekonomis). Pastikan rincian BBM solar, mobilisasi, dan ketersediaan unit backup tercantum jelas dalam penawaran.
+
+---
 
 Penyewaan genset menjadi solusi paling fleksibel dan hemat modal (*capex-free*) bagi penyelenggara acara, kontraktor proyek pembangunan, maupun pabrik yang membutuhkan daya cadangan sementara selama perbaikan trafo PLN. Namun, proses rental yang sukses membutuhkan koordinasi logistik yang matang agar tidak terjadi mati lampu di tengah event.
 

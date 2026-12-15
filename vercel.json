@@ -1,0 +1,47 @@
+{
+  "framework": "astro",
+  "buildCommand": "astro build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/artikel/jasa-genset-:city-hotel-rumah-sakit-dan-gedung",
+      "destination": "/artikel/perbedaan-genset-silent-vs-open-type/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-hotel-rumah-sakit-dan-gedung/",
+      "destination": "/artikel/perbedaan-genset-silent-vs-open-type/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-pabrik-dan-industri",
+      "destination": "/artikel/cara-menghitung-kebutuhan-daya-genset-kva-watt/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-pabrik-dan-industri/",
+      "destination": "/artikel/cara-menghitung-kebutuhan-daya-genset-kva-watt/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-service-overhaul-dan-maintenance",
+      "destination": "/artikel/standar-sop-maintenance-berkala-genset-diesel/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-service-overhaul-dan-maintenance/",
+      "destination": "/artikel/standar-sop-maintenance-berkala-genset-diesel/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-sewa-event-dan-konser",
+      "destination": "/artikel/panduan-sewa-genset-harian-bulanan-event-pabrik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/jasa-genset-:city-sewa-event-dan-konser/",
+      "destination": "/artikel/panduan-sewa-genset-harian-bulanan-event-pabrik/",
+      "permanent": true
+    }
+  ]
+}

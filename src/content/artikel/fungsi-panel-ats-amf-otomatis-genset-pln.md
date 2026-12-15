@@ -10,7 +10,11 @@ heroImage: '/images/machine-ats.webp'
 featured: false
 ---
 
-# Fungsi Panel ATS-AMF Otomatis: Solusi Perpindahan Listrik PLN ke Genset dalam 5 Detik
+## Jawaban Singkat
+
+Panel ATS-AMF (*Automatic Transfer Switch – Automatic Main Failure*) mendeteksi padamnya listrik PLN secara otomatis, menyalakan mesin genset, dan memindahkan suplai daya ke beban gedung/pabrik hanya dalam 5–10 detik tanpa intervensi operator—lalu otomatis mengembalikan ke PLN dan menjalankan *cooling down* saat listrik pulih.
+
+---
 
 Ketika listrik PLN padam di tengah malam, mengoperasikan genset secara manual menggunakan tuas handle COS (Change Over Switch) sangat merepotkan dan memakan waktu berharga. Pada fasilitas vital seperti ruang server IT, rumah sakit, tambak udang, dan pabrik kimia, keterlambatan menyalakan listrik selama 5 menit saja dapat menimbulkan kerugian fatal.
 
