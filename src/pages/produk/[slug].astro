@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -17,44 +18,87 @@ interface Props {
 
 const { product } = Astro.props;
 
-// Other products in the same brand series
-const otherProducts = allProducts.filter((p) => p.slug !== product.slug && p.brand === product.brand);
+// Other products (same brand first, topped up across catalog)
+const otherProducts = [
+  ...allProducts.filter((p) => p.slug !== product.slug && p.brand === product.brand),
+  ...allProducts.filter((p) => p.slug !== product.slug && p.brand !== product.brand),
+].slice(0, 6);
+const relatedArticles = (await getCollection('artikel')).slice(0, 4);
+
+const productTitleRaw = `${product.name} - Gensetora`;
+const productTitle = productTitleRaw.length < 55
+  ? `Jual ${product.name} Resmi - Gensetora`
+  : productTitleRaw;
+
+const productFaqs = [
+  {
+    question: `Berapa kapasitas output dan daya listrik ${product.model}?`,
+    answer: `${product.name} (${product.brand}) memiliki Max Output ${product.maxOutput} dan Rated Output ${product.ratedOutput} pada tegangan ${product.voltage} (${product.phase}, ${product.frequency}).`,
+  },
+  {
+    question: `Apa jenis bahan bakar dan kapasitas tangki unit ${product.model}?`,
+    answer: `Unit ini menggunakan bahan bakar ${product.fuel} dengan kapasitas tangki ${product.fuelTank} dan sistem penyalaan ${product.startingSystem}.`,
+  },
+  {
+    question: `Bagaimana batas beban aman pengoperasian genset ${product.model}?`,
+    answer: `Untuk menjaga umur mesin dan kestabilan alternator, batas rekomendasi beban kerja aman untuk model ini adalah ${product.recommendedLoadMax}.`,
+  },
+  {
+    question: `Data apa yang perlu disiapkan saat meminta penawaran harga?`,
+    answer: `Sertakan total beban daya (kW/kVA), durasi pemakaian harian atau standby, kebutuhan fasa (1 phase/3 phase), lokasi pengiriman, dan apakah perlu panel ATS-AMF atau silent box.`,
+  },
+];
 
 // Schema.org Structured Data
 const jsonLd = {
-  "@context": "https://schema.org/",
-  "@type": "Product",
-  "name": product.name,
-  "image": [`https://gensetora.com${product.image}`],
-  "description": product.shortDesc,
-  "sku": product.model,
-  "mpn": product.model,
-  "brand": {
-    "@type": "Brand",
-    "name": product.brand
-  },
-  "manufacturer": {
-    "@type": "Organization",
-    "name": product.brand
-  },
-  "offers": {
-    "@type": "Offer",
-    "url": `https://gensetora.com/produk/${product.slug}/`,
-    "priceCurrency": "IDR",
-    "price": "0",
-    "priceValidUntil": "2027-12-31",
-    "availability": "https://schema.org/InStock",
-    "itemCondition": "https://schema.org/NewCondition",
-    "seller": {
-      "@type": "Organization",
-      "name": "Gensetora Power Solutions"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": product.name,
+      "image": [`https://gensetora.com${product.image}`],
+      "description": product.shortDesc,
+      "sku": product.model,
+      "mpn": product.model,
+      "brand": {
+        "@type": "Brand",
+        "name": product.brand
+      },
+      "manufacturer": {
+        "@type": "Organization",
+        "name": product.brand
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": `https://gensetora.com/produk/${product.slug}/`,
+        "priceCurrency": "IDR",
+        "price": "0",
+        "priceValidUntil": "2027-12-31",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "name": "Gensetora Power Solutions"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": productFaqs.map((faq) => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.answer
+        }
+      }))
     }
-  }
+  ]
 };
 ---
 
 <Layout
-  title={`${product.name} - Gensetora`}
+  title={productTitle}
   description={`Jual ${product.model} (${product.brand}): Max Output ${product.maxOutput}, Rated ${product.ratedOutput}, Voltase ${product.voltage}, tangki ${product.fuelTank}. Bergaransi resmi.`}
 >
   <!-- Schema.org JSON-LD -->
@@ -234,10 +278,6 @@ const jsonLd = {
                 </a>
               </div>
             </div>
-                  Tabel Spesifikasi
-                </a>
-              </div>
-            </div>
 
             <!-- Full Technical Specifications Table -->
             <div id="spesifikasi" class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-6">
@@ -387,6 +427,71 @@ const jsonLd = {
                 </ul>
               </div>
 
+            </div>
+
+            <!-- Procurement Workflow & Load Checklist -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="bg-white p-6 rounded-2xl border border-slate-200 space-y-3">
+                <h2 class="font-heading font-extrabold text-base text-[#0A4347]">
+                  Alur Pengadaan &amp; Pengiriman Unit
+                </h2>
+                <ol class="space-y-2 text-xs text-slate-600 list-decimal pl-4">
+                  <li>Konsultasikan kebutuhan daya (kW/kVA), fasa listrik, dan lokasi proyek.</li>
+                  <li>Terima penawaran resmi unit berikut opsi panel ATS-AMF atau silent box.</li>
+                  <li>Konfirmasi jadwal uji fungsi/load bank sebelum pengiriman armada.</li>
+                  <li>Unit dikirim ke lokasi berikut panduan dasar pengoperasian dan perawatan.</li>
+                </ol>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-200 space-y-3">
+                <h2 class="font-heading font-extrabold text-base text-[#0A4347]">
+                  Checklist Data Beban Listrik
+                </h2>
+                <ul class="space-y-2 text-xs text-slate-600">
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">✓</span><span>Total daya peralatan dan arus lonjakan awal (starting).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">✓</span><span>Pemakaian sebagai daya utama (prime) atau cadangan (standby).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">✓</span><span>Kebutuhan listrik 1 phase (220V) atau 3 phase (380V).</span></li>
+                  <li class="flex items-start gap-2"><span class="text-emerald-700 font-bold">✓</span><span>Area penempatan indoor/outdoor dan ventilasi ruang genset.</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-4">
+              <h2 class="font-heading font-extrabold text-lg text-[#0A4347]">
+                Pertanyaan Umum {product.model}
+              </h2>
+              <div class="space-y-2.5">
+                {productFaqs.map((faq) => (
+                  <details class="group rounded-xl border border-slate-200 bg-slate-50 p-4">
+                    <summary class="cursor-pointer list-none font-bold text-xs sm:text-sm text-[#0A4347] flex items-center justify-between gap-3">
+                      <span>{faq.question}</span>
+                      <span class="text-[#009498] group-open:rotate-45 transition-transform text-base leading-none">+</span>
+                    </summary>
+                    <p class="mt-2.5 text-xs text-slate-600 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </div>
+
+            <!-- Technical Guides Cross-Links -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="font-heading font-extrabold text-base text-[#0A4347]">
+                  Panduan Teknis &amp; Pemilihan Genset
+                </h2>
+                <a href="/artikel/" class="text-xs font-bold text-[#009498] hover:underline">Semua artikel &rarr;</a>
+              </div>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                {relatedArticles.map((art) => (
+                  <li class="p-3 rounded-lg bg-slate-50 border border-slate-100">
+                    <a href={`/artikel/${art.slug}/`} class="font-semibold text-[#0A4347] hover:text-[#009498] hover:underline">
+                      {art.data.title} &rarr;
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
 
           </div>
